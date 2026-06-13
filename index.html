@@ -390,7 +390,21 @@ const DAYS=[
     ]
   },
   {
-    id:'tb', label:'Treino B', name:'Costas/Bíceps',
+    id:'tb', label:'Treino B', name:'Pernas (Quadríceps)',
+    wod:{ label:"AMRAP 8'", items:[
+      '10 Jump squat',
+      '12 Lunge alternado'
+    ]},
+    ex:[
+      {n:'Agachamento Livre',  s:4, r:'8',  yt:'agachamento livre barra execucao'},
+      {n:'Leg Press',          s:3, r:'12', yt:'leg press execucao'},
+      {n:'Cadeira Extensora',  s:3, r:'12', yt:'cadeira extensora execucao'},
+      {n:'Cadeira Abdutora',   s:3, r:'15', yt:'cadeira abdutora execucao'},
+      {n:'Panturrilha',        s:4, r:'15', yt:'panturrilha vertical maquina'}
+    ]
+  },
+  {
+    id:'tc', label:'Treino C', name:'Costas/Bíceps',
     wod:{ label:"AMRAP 10'", items:[
       '8 Burpees',
       '12 Remada unilateral com halter',
@@ -406,20 +420,6 @@ const DAYS=[
     ]
   },
   {
-    id:'tc', label:'Treino C', name:'Pernas (Quadríceps)',
-    wod:{ label:"AMRAP 8'", items:[
-      '10 Jump squat',
-      '12 Lunge alternado'
-    ]},
-    ex:[
-      {n:'Agachamento Livre',  s:4, r:'8',  yt:'agachamento livre barra execucao'},
-      {n:'Leg Press 45º',      s:3, r:'12', yt:'leg press 45 execucao'},
-      {n:'Cadeira Extensora',  s:3, r:'12', yt:'cadeira extensora execucao'},
-      {n:'Cadeira Abdutora',   s:3, r:'15', yt:'cadeira abdutora execucao'},
-      {n:'Panturrilha no Vertical (Máquina)', s:4, r:'15', yt:'panturrilha vertical maquina'}
-    ]
-  },
-  {
     id:'td', label:'Treino D', name:'Pernas (Posterior/Glúteo)',
     wod:{ label:"AMRAP 10'", items:[
       '10 Jump squat',
@@ -427,11 +427,11 @@ const DAYS=[
       '10 Burpees'
     ]},
     ex:[
-      {n:'Stiff com Barra',   s:4, r:'8',  yt:'stiff com barra execucao'},
-      {n:'Leg Press Machine', s:3, r:'12', yt:'leg press maquina execucao'},
-      {n:'Cadeira Flexora',   s:3, r:'12', yt:'cadeira flexora execucao'},
-      {n:'Cadeira Adutora',   s:3, r:'15', yt:'cadeira adutora execucao'},
-      {n:'Panturrilha no Vertical (Máquina)', s:4, r:'15', yt:'panturrilha vertical maquina'}
+      {n:'Stiff com Barra',     s:4, r:'8',  yt:'stiff com barra execucao'},
+      {n:'Elevação Pélvica',    s:3, r:'12', yt:'elevacao pelvica execucao'},
+      {n:'Cadeira Flexora',     s:3, r:'12', yt:'cadeira flexora execucao'},
+      {n:'Cadeira Adutora',     s:3, r:'15', yt:'cadeira adutora execucao'},
+      {n:'Panturrilha',         s:4, r:'15', yt:'panturrilha vertical maquina'}
     ]
   }
 ];
